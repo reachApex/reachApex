@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi :>
 
+Hi, I'm Mickey, an IT Specialist for System Integration apprentice from Germany with a strong interest in cybersecurity, networking, and systems administration.
+
+I work with Python, TypeScript, Git, and CI/CD workflows, and I enjoy learning through hands-on projects. Currently expanding my skills through Docker-based development and building a personal homelab with Proxmox and virtualized environments.
+
+### contact me
+E-Mail: mickey.conradt@web.de
 <!--
 **reachApex/reachApex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
