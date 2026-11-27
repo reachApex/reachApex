@@ -1,6 +1,6 @@
 ## Hi :>
 
-Hi, I'm Mickey, an IT Specialist for System Integration apprentice from Germany with a strong interest in cybersecurity, networking, and systems administration.
+Hi, I'm Mickey, currently training as an IT Specialist for System Integration in Germany. I have a strong interest in cybersecurity, networking, and systems administration.
 
 I work with Python, TypeScript, Git, and CI/CD workflows, and I enjoy learning through hands-on projects. Currently expanding my skills through Docker-based development and building a personal homelab with Proxmox and virtualized environments.
 
